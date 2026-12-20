@@ -3,7 +3,7 @@
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=JagritThukral" alt="JagritThukral" /> </p>
 
 <p align="left">Hey, I'm  jagrit. Check out <a href="https://jagritthukral.dev">jagritthukral.dev</a> My website </p>
-
+<p>All of my repositories code is written by me and AI is not used for writing code or spoon-feeding me solutions</p>
 ###  Languages and Tools:
 <p>These Are some of the languages, tools that I know and use</p>
 
